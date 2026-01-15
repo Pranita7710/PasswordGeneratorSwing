@@ -40,6 +40,7 @@ public class PasswordGeneratorSwing extends JFrame implements ActionListener {
         numbers.setBounds(30, 130, 200, 25);
         add(numbers);
 
+        
         symbols = new JCheckBox("Include Symbols");
         symbols.setBounds(30, 160, 200, 25);
         add(symbols);
